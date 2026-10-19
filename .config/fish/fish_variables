@@ -1,6 +1,10 @@
 # This file contains fish universal variable definitions.
 # VERSION: 3.0
+SETUVAR --export GLFW_IM_MODULE:ibus
+SETUVAR --export QT_IM_MODULE:fcitx
+SETUVAR --export SDL_IM_MODULE:fcitx
 SETUVAR TERMINAL:kitty
+SETUVAR --export XMODIFIERS:\x40im\x3dfcitx
 SETUVAR __fish_initialized:4300
 SETUVAR fish_ambiguous_width:1
 SETUVAR fish_user_paths:/home/andev/go/bin\x1e/home/andev/\x2eopencode/bin\x1e/home/andev/\x2epyenv/bin\x1e/home/andev/\x2elocal/bin

@@ -52,3 +52,9 @@ but completions fish | source
 
 # Added by Antigravity CLI installer
 set -gx PATH "/home/andev/.local/bin" $PATH
+if status is-login
+    set -Ux QT_IM_MODULE fcitx
+    set -Ux XMODIFIERS @im=fcitx
+    set -Ux SDL_IM_MODULE fcitx
+    set -Ux GLFW_IM_MODULE ibus
+end
