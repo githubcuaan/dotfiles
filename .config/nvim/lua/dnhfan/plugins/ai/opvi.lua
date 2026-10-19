@@ -1,5 +1,5 @@
 return {
-  dir = "/home/andev/projects/opvi",
+  dir = "/home/andev/dev/projects/personal/opvi",
   name = "opvi.nvim",
   cmd = {
     "OpviConnect",

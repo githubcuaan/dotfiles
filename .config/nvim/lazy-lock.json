@@ -37,7 +37,7 @@
   },
   "copilot.lua": {
     "branch": "master",
-    "commit": "b4bf055bf394c2e17eed3bf65ccf427e60f7e64c"
+    "commit": "3f1f8cc30783ca905224eadebaa6ddfd73c28828"
   },
   "dropbar.nvim": {
     "branch": "master",
@@ -57,7 +57,7 @@
   },
   "gitsigns.nvim": {
     "branch": "main",
-    "commit": "851a051e2bd2caba97e23314c68d69f1b1cf5d19"
+    "commit": "fd780920613e541cbdfac41bf711583ed49f9249"
   },
   "image.nvim": {
     "branch": "master",
@@ -81,7 +81,7 @@
   },
   "mason-lspconfig.nvim": {
     "branch": "main",
-    "commit": "e17625cdc8c2650787467398e02c5d63a2cde966"
+    "commit": "00b5473cca4db5b410ff4bae724e3b6e21f2687f"
   },
   "mason-tool-installer.nvim": {
     "branch": "main",
@@ -93,7 +93,7 @@
   },
   "mini.icons": {
     "branch": "main",
-    "commit": "f642e3ba8c12afbc8f32f6d77ef6597eac56786f"
+    "commit": "f916635dc5ae2f479fbb9ab8184bb9444b62e86c"
   },
   "noice.nvim": {
     "branch": "main",
@@ -117,11 +117,11 @@
   },
   "nvim-lsp-file-operations": {
     "branch": "master",
-    "commit": "6f0997687c8dd2e3217a160167078b8bff052c43"
+    "commit": "8b150305362e971db0c40cee89ea4576a64e86cd"
   },
   "nvim-lspconfig": {
     "branch": "master",
-    "commit": "6d27c288ff951e1e94cb5f91c800adeddf0dc0c2"
+    "commit": "45a3a444b710511c39abca3b60bb6e23a21e3de5"
   },
   "nvim-surround": {
     "branch": "main",
@@ -129,7 +129,7 @@
   },
   "nvim-treesitter": {
     "branch": "main",
-    "commit": "1a4f47b03dfe92d28de7d5654c67327ef008c9e6"
+    "commit": "29212d826054bb2948fa9d3a99eca9bf6a050eb2"
   },
   "nvim-treesitter-textobjects": {
     "branch": "main",
@@ -145,7 +145,7 @@
   },
   "nvim-web-devicons": {
     "branch": "master",
-    "commit": "58447c1fca354bbf184425e4a8d01deecbd6f3c4"
+    "commit": "ec309a0eaff6ea967e58c275996155ab5c16938d"
   },
   "open-browser.vim": {
     "branch": "master",
@@ -173,11 +173,11 @@
   },
   "scope.nvim": {
     "branch": "main",
-    "commit": "228aabdb1b9cc74f0c0ccec88e79873857236e49"
+    "commit": "01cc3d5bb794e6d7afbb1b02a7e941ddf736d9ea"
   },
   "smart-splits.nvim": {
     "branch": "master",
-    "commit": "07dbad410256f755e69ffd31cb8d122bcd6b91f7"
+    "commit": "5fd4fe53c2df2009e689f61511e3c474a9eccbaf"
   },
   "snacks.nvim": {
     "branch": "main",
