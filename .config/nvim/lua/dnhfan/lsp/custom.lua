@@ -4,6 +4,18 @@ local utils = require("dnhfan.core.utils")
 local custom_configs = {
   eslint = require("dnhfan.lsp.eslint"),
   vtsls = require("dnhfan.lsp.vtsls"),
+  pyright = {
+    root_markers = {
+      "pyrightconfig.json",
+      "pyproject.toml",
+      "setup.py",
+      "setup.cfg",
+      "requirements.txt",
+      "Pipfile",
+      ".git",
+      ".venv",
+    },
+  },
 }
 
 -- Duyệt danh sách, gộp config
