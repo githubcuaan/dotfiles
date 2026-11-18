@@ -16,6 +16,8 @@ export PATH=$PATH:$JAVA_HOME/bin
 # Android
 export ANDROID_HOME=$HOME/Android/Sdk
 export PATH=$PATH:$ANDROID_HOME/platform-tools:$ANDROID_HOME/cmdline-tools/latest/bin
+export ANDROID_AVD_HOME="$HOME/.config/.android/avd"
+export PATH=$PATH:$ANDROID_HOME/emulator
 
 # pipx
 export PATH="$PATH:$HOME/.local/bin"
