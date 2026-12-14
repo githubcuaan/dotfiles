@@ -15,3 +15,5 @@ export PATH="/home/andev/.local/bin:$PATH"
 export PATH="$HOME/.pub-cache/bin:$PATH"
 
 if command -v wt >/dev/null 2>&1; then eval "$(command wt config shell init zsh)"; fi
+
+. "$HOME/.config/laravel-cli/env.sh"
