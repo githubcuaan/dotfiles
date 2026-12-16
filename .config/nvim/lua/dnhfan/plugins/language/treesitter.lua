@@ -34,7 +34,7 @@ return {
 
     --  4. Bật Indentation (API mới)
     vim.api.nvim_create_autocmd("FileType", {
-      pattern = { "lua", "javascript", "php", "typescript", "json" }, -- Liệt kê list cần thiết
+      pattern = { "lua", "javascript", "javascriptreact", "php", "typescript", "typescriptreact", "json" },
       callback = function()
         -- Không dùng cho blade vì đại ca đã disable từ trước
         if vim.bo.filetype ~= "blade" then
