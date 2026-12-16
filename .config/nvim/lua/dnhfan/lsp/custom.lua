@@ -24,3 +24,10 @@ for _, server in ipairs(utils.lsp_servers) do
   vim.lsp.config(server, config)
   vim.lsp.enable(server)
 end
+
+vim.lsp.config("laravel_lsp", {
+  cmd = { "laravel-lsp" },
+  filetypes = { "php", "blade" },
+  root_markers = { "artisan" },
+})
+vim.lsp.enable("laravel_lsp")

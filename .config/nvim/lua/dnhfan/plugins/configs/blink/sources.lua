@@ -5,6 +5,7 @@ return {
     "path",
     "buffer",
     "copilot",
+    "laravel",
   },
   per_filetype = {
     opencode_ask = { "lsp", "buffer" },
@@ -18,6 +19,11 @@ return {
       module = "blink-cmp-copilot",
       score_offset = 100,
       async = true,
+    },
+    laravel = {
+      name = "Laravel",
+      module = "laravel.extensions.completion.blink",
+      score_offset = 95,
     },
     cmdline = {},
     buffer = {
