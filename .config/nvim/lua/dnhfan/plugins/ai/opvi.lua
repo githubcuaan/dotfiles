@@ -35,5 +35,12 @@ return {
       end,
       desc = "Ask OpenCode (buffer)",
     },
+    {
+      "<leader>cs",
+      function()
+        require("opvi").ask_session()
+      end,
+      desc = "Ask Opencode w session picker",
+    }
   },
 }
