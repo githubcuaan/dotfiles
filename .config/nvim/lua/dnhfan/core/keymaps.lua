@@ -23,6 +23,8 @@ keymap.set('n', '-', '<C-x>', { desc = "Decrease Sequence" })
 -- scrolling (not move cursor)
 keymap.set("n", "<S-j>", "<C-e>", { silent = true })
 keymap.set("n", "<S-k>", "<C-y>", { silent = true })
+keymap.set("n", "<S-h>", "zh", { silent = true, desc = "Scroll left" })
+keymap.set("n", "<S-l>", "zl", { silent = true, desc = "Scroll right" })
 
 -- buffer mving
 keymap.set("n", "<Tab>", ":bnext<CR>", {
